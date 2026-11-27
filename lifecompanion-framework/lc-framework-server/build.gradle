@@ -20,7 +20,7 @@ dependencies {
 
 }
 
-version = '1.14.15'
+version = '1.14.16'
 
 ext {
     env = project.hasProperty('env') ? project.property('env') : 'local'
